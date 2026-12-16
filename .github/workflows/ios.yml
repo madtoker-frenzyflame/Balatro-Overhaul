@@ -21,10 +21,10 @@ concurrency:
 jobs:
   build:
     name: Unsigned IPA (bring your own game)
-    runs-on: xcode-27
+    runs-on: macos-26
     timeout-minutes: 45
     env:
-      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      DEVELOPER_DIR: /Applications/Xcode_26.5.app/Contents/Developer
       OVERHAUL_IOS_SOURCE_URL: https://github.com/${{ github.repository }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
